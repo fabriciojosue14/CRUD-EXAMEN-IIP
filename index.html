@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <title>Sistema de Gestión de Clientes</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+
+</head>
+
+<body class="bg-light">
+
+<div class="container mt-4">
+
+    <div class="card shadow">
+
+        <div class="card-header bg-primary text-white">
+
+            <h2 class="text-center">
+
+                Sistema de Gestión de Clientes
+
+            </h2>
+
+        </div>
+
+        <div class="card-body">
+
+            <div class="row">
+
+                <div class="col-md-6 mb-3">
+
+                    <label class="form-label">
+
+                        Nombre
+
+                    </label>
+
+                    <input
+                        type="text"
+                        id="nombre"
+                        class="form-control">
+
+                </div>
+
+                <div class="col-md-6 mb-3">
+
+                    <label class="form-label">
+
+                        Apellido
+
+                    </label>
+
+                    <input
+                        type="text"
+                        id="apellido"
+                        class="form-control">
+
+                </div>
+
+                <div class="col-md-6 mb-3">
+
+                    <label class="form-label">
+
+                        Teléfono
+
+                    </label>
+
+                    <input
+                        type="text"
+                        id="telefono"
+                        class="form-control">
+
+                </div>
+
+                <div class="col-md-6 mb-3">
+
+                    <label class="form-label">
+
+                        Correo
+
+                    </label>
+
+                    <input
+                        type="email"
+                        id="correo"
+                        class="form-control">
+
+                </div>
+
+                <div class="col-md-12 mb-3">
+
+                    <label class="form-label">
+
+                        Ciudad
+
+                    </label>
+
+                    <input
+                        type="text"
+                        id="ciudad"
+                        class="form-control">
+
+                </div>
+
+            </div>
+
+            <div class="text-center">
+
+                <button
+                    id="btnGuardar"
+                    class="btn btn-success">
+
+                    Guardar
+
+                </button>
+
+        
+                <button
+                    id="btnCargar"
+                    class="btn btn-primary">
+
+                    Ver pacientes registrados
+
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <div class="card shadow mt-4">
+
+        <div class="card-header bg-dark text-white">
+
+            <h4 class="text-center">
+
+                Clientes Registrados
+
+            </h4>
+
+        </div>
+
+        <div class="card-body">
+
+            <table class="table table-bordered table-hover table-striped">
+
+                <thead class="table-dark">
+
+                    <tr>
+
+                        <th>ID</th>
+
+                        <th>Nombre</th>
+
+                        <th>Apellido</th>
+
+                        <th>Teléfono</th>
+
+                        <th>Correo</th>
+
+                        <th>Ciudad</th>
+
+                        <th>Acciones</th>
+
+                    </tr>
+
+                </thead>
+
+                <tbody id="tablaClientes">
+
+                </tbody>
+
+            </table>
+
+        </div>
+
+    </div>
+
+</div>
+
+<script src="renderer.js"></script>
+
+</body>
+
+</html>
